@@ -171,3 +171,31 @@ body {
 .status-text {
   line-height: 1.3;
 }
+
+.donate-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  background-color: #222227;
+  border: 1px solid #2f2f37;
+  border-radius: 8px;
+  padding: 8px 10px;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 500;
+  color: #e4e4e7;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.donate-link:hover {
+  background-color: #28282f;
+  border-color: #fc3f1d;
+  color: #ffffff;
+}
+
+.donate-heart {
+  color: #fc3f1d;
+  font-size: 13px;
+  line-height: 1;
+}
