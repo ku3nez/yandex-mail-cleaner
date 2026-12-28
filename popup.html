@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Yandex Mail Cleaner</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <img src="icons/icon48.png" alt="" class="logo">
+        <div>
+          <h1 class="title">Yandex Mail Cleaner</h1>
+          <p class="subtitle">Антиреклама и защита от трекеров</p>
+        </div>
+      </div>
+    </header>
+
+    <main class="settings">
+      <label class="card">
+        <div class="card-text">
+          <span class="card-title">Скрывать рекламу в Яндекс Почте</span>
+          <span class="card-desc">Верхний баннер, правая колонка, «Отключить рекламу»</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="hideMailAds">
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="card">
+        <div class="card-text">
+          <span class="card-title">Блокировать рекламные сети Яндекса</span>
+          <span class="card-desc">Директ, РСЯ, AdFox, yabs</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="blockYandexAds">
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="card">
+        <div class="card-text">
+          <span class="card-title">Блокировать трекеры Яндекса</span>
+          <span class="card-desc">Метрика, Вебвизор, клики, AppMetrica</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="blockYandexTrackers">
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="card">
+        <div class="card-text">
+          <span class="card-title">Скрывать виджет «Алиса Про»</span>
+          <span class="card-desc">Плавающая кнопка в правом нижнем углу</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="hideAliceWidget">
+          <span class="slider"></span>
+        </span>
+      </label>
+
+      <label class="card">
+        <div class="card-text">
+          <span class="card-title">Компактный блок места</span>
+          <span class="card-desc">Убирает кнопку «Увеличить место», оставляя индикатор ГБ</span>
+        </div>
+        <span class="switch">
+          <input type="checkbox" id="compactStorageCard">
+          <span class="slider"></span>
+        </span>
+      </label>
+    </main>
+
+    <footer class="status" id="statusBar">
+      <span class="status-dot" id="statusDot"></span>
+      <span class="status-text" id="statusText">Загрузка статуса…</span>
+    </footer>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

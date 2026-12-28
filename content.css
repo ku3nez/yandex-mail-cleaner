@@ -1,0 +1,51 @@
+html.ymc-hide-ads [data-ymc-hidden="ad"],
+html.ymc-hide-ads [data-key*="direct"],
+html.ymc-hide-ads [data-testid*="direct-line"],
+html.ymc-hide-ads [data-testid*="mail-direct"],
+html.ymc-hide-ads [data-testid="right-column-ad"],
+html.ymc-hide-ads .mail-DirectLine,
+html.ymc-hide-ads [class*="DirectLine"],
+html.ymc-hide-ads [class*="MailDirect"],
+html.ymc-hide-ads [class*="RightColumnAd"],
+html.ymc-hide-ads [class*="TopDirect"],
+html.ymc-hide-ads [class*="DirectBanner"],
+html.ymc-hide-ads [id^="yandex_rtb_"],
+html.ymc-hide-ads [id^="yandex_ad_"],
+html.ymc-hide-ads [id^="adfox_"],
+html.ymc-hide-alice [data-ymc-hidden="alice"] {
+  display: none !important;
+  visibility: hidden !important;
+  height: 0 !important;
+  max-height: 0 !important;
+  min-height: 0 !important;
+  overflow: hidden !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+
+html.ymc-compact-storage [data-ymc-storage-btn="1"] {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+html.ymc-compact-storage [data-ymc-storage-card="1"] {
+  padding: 8px 10px !important;
+  gap: 6px !important;
+  border-radius: 10px !important;
+  min-height: 0 !important;
+  height: auto !important;
+  font-size: 12px !important;
+  line-height: 1.25 !important;
+}
+
+html.ymc-compact-storage [data-ymc-storage-card="1"] a,
+html.ymc-compact-storage [data-ymc-storage-card="1"] span,
+html.ymc-compact-storage [data-ymc-storage-card="1"] p {
+  font-size: 12px !important;
+  line-height: 1.25 !important;
+}

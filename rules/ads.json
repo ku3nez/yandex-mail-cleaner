@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yabs.yandex.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 2,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yabs.yandex.com^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 3,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yabs.yandex.by^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 4,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yabs.yandex.kz^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 5,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||an.yandex.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 6,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||an.yandex.com^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 7,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||ads.adfox.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 8,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||banners.adfox.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 9,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||matchid.adfox.yandex.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 10,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||awaps.yandex.net^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 11,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||bs.yandex.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 12,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yandex.ru/ads/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 13,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yandex.com/ads/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 14,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||avatars.mds.yandex.net/get-direct/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 15,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||avatars.mds.yandex.net/get-yabs_performance/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 16,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||avatars.mds.yandex.net/get-adfox-content/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 17,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||direct.yandex.ru/ads/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 18,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||adfox.yandex.ru^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 19,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||yabs.yandex.net^",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  },
+  {
+    "id": 20,
+    "priority": 1,
+    "action": { "type": "block" },
+    "condition": {
+      "urlFilter": "||avatars.mds.yandex.net/get-yabs/",
+      "resourceTypes": ["script", "xmlhttprequest", "image", "sub_frame", "ping", "media", "other"]
+    }
+  }
+]
