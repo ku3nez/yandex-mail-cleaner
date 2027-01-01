@@ -1,4 +1,4 @@
-# Yandex Mail Cleaner & Anti-Tracker
+# Adblock & Anti-Tracker for Yandex Mail
 
 Лёгкое расширение Manifest V3 для Chromium-браузеров (Chrome, Яндекс.Браузер, Edge, Brave, Vivaldi).
 Убирает рекламу и плавающий виджет «Алиса Про» в Яндекс Почте, а также блокирует рекламные сети и трекеры Яндекса на сетевом уровне через `declarativeNetRequest`.

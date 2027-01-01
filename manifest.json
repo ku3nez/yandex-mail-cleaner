@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Yandex Mail Cleaner & Anti-Tracker",
+  "name": "Adblock & Anti-Tracker for Yandex Mail",
   "version": "1.0.0",
   "description": "Убирает рекламу и виджет Алисы в Яндекс Почте и блокирует трекеры Яндекса (Метрика, Вебвизор, AdFox, Директ).",
   "permissions": [
@@ -58,7 +58,7 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Yandex Mail Cleaner",
+    "default_title": "Adblock & Anti-Tracker for Yandex Mail",
     "default_icon": {
       "16": "icons/icon16.png",
       "48": "icons/icon48.png",
